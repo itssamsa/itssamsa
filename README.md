@@ -18,7 +18,7 @@
      alt="Coding" width="280" style="margin-left: 25px; margin-top: 5px; margin-bottom: 5px;">
 
 
-My name is Sara, and I'm currently studying Systems Engineering and Computer Science at the University of Quindío. I'm passionate about software development, technology, and self-learning, always seeking to combine the technical with the creative.  
+My name is Sara, and I'm currently studying Systems Engineering and Computer Science. I'm passionate about software development, technology, and self-learning, always seeking to combine the technical with the creative.  
 
 🎮 I love video games.  
 🎸 I enjoy playing musical instruments.  
