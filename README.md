@@ -59,6 +59,18 @@ My name is Sara, and I'm currently studying Systems Engineering and Computer Sci
 
 <hr width="100%">
 
+<h2>Certifications</h2>
+
+<p align="left">
+  <a href="https://www.credly.com/badges/72bb3bbc-d8c5-408f-9ccf-f66c9dd19704/public_url" target="_blank">
+    <img src="https://raw.githubusercontent.com/itssamsa/itssamsa/ecd6d9f06d171c23b31cf946aeb62004c3b1db4f/python-for-data-science.png"
+         alt="IBM Python for Data Science Badge"
+         width="120">
+  </a>
+</p>
+
+<hr width="100%">
+
 <h2 >Github stats:</h2> 
 
 [![](https://github-readme-stats.vercel.app/api?username=itssamsa&show_icons=true&theme=tokyonight&hide_border=true&locale=en)](https://github.com/itssamsa)
